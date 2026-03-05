@@ -1,0 +1,55 @@
+📋 RESEARCH DATASET DIRECT LINKS
+KEEL Imbalanced Multiclass (Top Priority)
+glass6 (214 samples, 6 classes):
+https://sci2s.ugr.es/keel/dataset.php?cod=glass6
+
+ecoli4 (336 samples, 8 classes):
+https://sci2s.ugr.es/keel/dataset.php?cod=ecoli4
+
+yeast5 (1484 samples, 5 classes):
+https://sci2s.ugr.es/keel/dataset.php?cod=yeast5
+
+yeast6 (1484 samples, 10 classes):
+https://sci2s.ugr.es/keel/dataset.php?cod=yeast6
+
+KEEL Full Collection:
+https://sci2s.ugr.es/keel/imbalanced.php
+
+UCI ML Repository
+Letter Recognition (20K, 26 classes):
+https://archive.ics.uci.edu/dataset/59/letter
+
+Multiple Features (2K, 10 classes):
+https://archive.ics.uci.edu/dataset/72/multiple+features
+
+Optical Digits (5.6K, 10 classes):
+https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits
+
+Gas Sensor Array (13K, 6 classes):
+https://archive.ics.uci.edu/dataset/224/gas+sensor+array+drift+dataset
+
+LIBSVM Multiclass (SVM Benchmark)
+Segment (2.3K, 7 classes):
+https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass/segment.scale
+
+Letter (20K, 26 classes):
+https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass/letter.scale
+
+Scikit-learn (Instant Load)
+Digits: from sklearn.datasets import load_digits
+
+Wine: from sklearn.datasets import load_wine
+
+Covertype (581K): from sklearn.datasets import fetch_covtype
+
+Kaggle Large Scale
+HIGGS (11M): https://www.kaggle.com/datasets/cern-particle-physics-data/higgs-boson
+
+Poker Hand (1M): https://www.kaggle.com/datasets/poker-hand-dataset
+
+Covertype: https://www.kaggle.com/datasets/uciml/covertype
+
+OpenML Direct CSV
+Phishing (11K): https://www.openml.org/data/v1/933/csv
+
+Robot (160K): https://www.openml.org/data/v1/1888/csv
